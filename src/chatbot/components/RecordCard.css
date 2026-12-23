@@ -1,0 +1,5 @@
+.cb-record__headline { margin-bottom: var(--cb-3); font-family: var(--cb-font-display); font-size: 1.625rem; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; line-height: 1.2; }
+.cb-record__headline span { display: block; margin-top: var(--cb-1); color: var(--cb-ink-2); font-family: var(--cb-font); font-size: var(--cb-text-sm); font-weight: 400; letter-spacing: 0; }
+.cb-record__fields { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: var(--cb-3) var(--cb-5); font-size: var(--cb-text-sm); }
+.cb-record__fields dt { color: var(--cb-ink-3); }
+.cb-record__fields dd { font-size: var(--cb-text-md); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }

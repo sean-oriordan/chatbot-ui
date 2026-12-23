@@ -1,0 +1,17 @@
+.cb-rank { container-type: inline-size; font-size: var(--cb-text-sm); }
+.cb-rank li > * { display: grid; grid-template-columns: minmax(110px, 28%) minmax(0, 1fr) auto; align-items: center; gap: var(--cb-4); width: 100%; min-height: 28px; padding: 3px 0; border: 0; border-radius: var(--cb-radius-sm); background: none; text-align: left; }
+.cb-rank li > button { cursor: pointer; }
+.cb-rank li > button:hover { background: var(--cb-surface-sunken); }
+.cb-rank__label { line-height: 1.35; overflow-wrap: anywhere; }
+.cb-rank__label span { display: block; color: var(--cb-ink-3); font-size: var(--cb-text-xs); }
+.cb-rank__track { height: 8px; }
+.cb-rank__track i { display: block; height: 100%; border-radius: 0 2px 2px 0; background: var(--cb-mark-done); animation: cb-grow 420ms var(--cb-ease) both; transform-origin: left; }
+.cb-rank__value { min-width: 3em; font-variant-numeric: tabular-nums; text-align: right; }
+
+/* The one the answer is about */
+.cb-rank [data-highlight] .cb-rank__track i { background: var(--cb-ink); }
+.cb-rank [data-highlight] :is(.cb-rank__label, .cb-rank__value) { font-weight: 600; }
+@container (max-width: 420px) {
+  .cb-rank li > * { grid-template-columns: minmax(0, 1fr) auto; gap: 2px var(--cb-3); }
+  .cb-rank__track { grid-row: 2; grid-column: 1 / -1; height: 6px; }
+}

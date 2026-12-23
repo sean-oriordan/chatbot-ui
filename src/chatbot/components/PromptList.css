@@ -1,0 +1,8 @@
+.cb-prompts { container-type: inline-size; }
+.cb-prompts button { display: flex; align-items: center; gap: 0 var(--cb-3); width: calc(100% + 2 * var(--cb-2)); min-height: 36px; margin-inline: calc(-1 * var(--cb-2)); padding: var(--cb-1) var(--cb-2); border: 0; border-radius: var(--cb-radius-sm); background: none; color: var(--cb-ink); text-align: left; cursor: pointer; transition: background var(--cb-fast); }
+.cb-prompts button:hover { background: var(--cb-surface-hover); }
+.cb-prompts__kind { flex: 0 0 84px; color: var(--cb-ink-3); font-size: var(--cb-text-sm); }
+.cb-prompts__text { flex: 1; min-width: 0; }
+.cb-prompts svg { color: var(--cb-ink-3); transition: transform var(--cb-fast) var(--cb-ease); }
+.cb-prompts button:hover svg { color: var(--cb-ink); transform: translateX(2px); }
+@container (max-width: 460px) { .cb-prompts__kind { display: none; } }

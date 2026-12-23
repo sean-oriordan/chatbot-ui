@@ -1,0 +1,3 @@
+.cb-fact__label, .cb-fact__context { color: var(--cb-ink-2); font-size: var(--cb-text-sm); }
+.cb-fact__value { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--cb-4); font-family: var(--cb-font-display); font-size: var(--cb-text-xl); font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -0.03em; line-height: 1.25; }
+.cb-fact__value .cb-pill { font-family: var(--cb-font); letter-spacing: 0; }

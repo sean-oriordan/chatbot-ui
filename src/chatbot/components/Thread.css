@@ -1,0 +1,29 @@
+.cb-thread {
+  position: relative;
+  container: cb-thread / inline-size;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+/* Positioned, so hidden screen-reader text cannot stretch the page */
+.cb-thread__scroll { position: relative; flex: 1; min-height: 0; overflow-y: auto; }
+
+.cb-thread__column,
+.cb-thread__dock {
+  width: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+  padding-inline: var(--cb-6);
+}
+
+.cb-thread__column { display: flex; flex-direction: column; gap: var(--cb-8); min-height: 100%; padding-block: var(--cb-8); }
+.cb-thread__dock { position: relative; padding-bottom: var(--cb-4); }
+.cb-thread__jump { position: absolute; top: -44px; left: 50%; transform: translateX(-50%); box-shadow: var(--cb-shadow-raised); }
+.cb-thread__disclaimer { margin-top: var(--cb-2); color: var(--cb-ink-3); font-size: var(--cb-text-xs); text-align: center; }
+
+@container cb-thread (max-width: 520px) {
+  .cb-thread__column, .cb-thread__dock { padding-inline: var(--cb-4); }
+  .cb-thread__column { gap: var(--cb-6); padding-block: var(--cb-5); }
+}

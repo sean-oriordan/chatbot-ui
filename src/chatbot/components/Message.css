@@ -1,0 +1,6 @@
+.cb-user-message { position: relative; display: flex; justify-content: flex-end; }
+.cb-user-message p { max-width: min(80%, 56ch); padding: var(--cb-2) var(--cb-4); border-radius: var(--cb-radius-lg); background: var(--cb-user); color: var(--cb-on-user); overflow-wrap: anywhere; white-space: pre-wrap; }
+
+/* The answer takes the full column. No avatar gutter, so data gets the width. */
+.cb-assistant-message { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cb-4); }
+.cb-assistant-message__pending { min-height: 28px; color: var(--cb-ink-3); animation: cb-breathe 700ms ease-in-out infinite alternate; }

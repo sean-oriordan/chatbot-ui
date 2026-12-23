@@ -1,0 +1,70 @@
+.cb-richtext {
+  display: grid;
+  gap: var(--cb-3);
+  max-width: 68ch;
+  overflow-wrap: anywhere;
+}
+
+/* The verdict. Everything after it supports it. */
+.cb-richtext[data-lead] > p:first-child { font-size: var(--cb-text-lead); line-height: 1.45; letter-spacing: -0.008em; text-wrap: pretty; }
+
+.cb-richtext strong { font-weight: 600; }
+
+.cb-richtext code {
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--cb-surface-hover);
+  font-family: var(--cb-font-mono);
+  font-size: 0.88em;
+}
+
+.cb-richtext h3 { margin-top: var(--cb-2); font-size: var(--cb-text-md); font-weight: 600; }
+.cb-richtext a { color: var(--cb-accent); text-underline-offset: 3px; }
+
+.cb-cited { white-space: nowrap; }
+
+.cb-cite {
+  display: inline-grid;
+  place-items: center;
+  min-width: 17px;
+  height: 17px;
+  margin: 0 0 0 4px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: 5px;
+  background: var(--cb-surface-hover);
+  color: var(--cb-ink-2);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1;
+  vertical-align: 2px;
+  cursor: pointer;
+  transition: background var(--cb-fast), color var(--cb-fast);
+}
+
+.cb-cite:hover,
+.cb-cite[data-active] { background: var(--cb-accent); color: var(--cb-on-accent); }
+
+.cb-richtext ul,
+.cb-richtext ol {
+  display: grid;
+  gap: var(--cb-1);
+  padding-left: var(--cb-5);
+}
+
+.cb-richtext ul { list-style: disc; }
+.cb-richtext ol { list-style: decimal; }
+.cb-richtext li::marker { color: var(--cb-ink-3); }
+
+.cb-richtext[data-streaming] > :last-child::after {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 1.05em;
+  margin-left: 3px;
+  border-radius: 1px;
+  background: var(--cb-ink);
+  vertical-align: text-bottom;
+  animation: cb-breathe 600ms ease-in-out infinite alternate;
+}

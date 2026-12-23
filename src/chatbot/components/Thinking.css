@@ -1,0 +1,13 @@
+.cb-thinking { min-width: 0; font-size: var(--cb-text-sm); }
+.cb-thinking > button { display: flex; align-items: center; gap: var(--cb-2); max-width: 100%; min-height: 28px; margin-left: calc(-1 * var(--cb-2)); padding: 0 var(--cb-2); border: 0; border-radius: var(--cb-radius-sm); background: none; color: var(--cb-ink-2); text-align: left; cursor: pointer; }
+.cb-thinking > button:hover { background: var(--cb-surface-hover); color: var(--cb-ink); }
+.cb-thinking__line { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; animation: cb-rise 240ms var(--cb-ease); }
+
+/* A slow sheen marks the thought as still forming */
+.cb-thinking__line.is-live { background: linear-gradient(100deg, var(--cb-ink-3) 40%, var(--cb-ink) 50%, var(--cb-ink-3) 60%) 0 0 / 250% 100%; background-clip: text; color: transparent; animation: cb-rise 240ms var(--cb-ease), cb-sheen 2.2s linear infinite; }
+.cb-thinking__chevron { transition: transform var(--cb-fast) var(--cb-ease); }
+.cb-thinking__chevron.is-open { transform: rotate(180deg); }
+.cb-thinking__body { margin-top: var(--cb-1); padding-left: var(--cb-4); border-left: 2px solid var(--cb-line); color: var(--cb-ink-2); }
+
+@keyframes cb-sheen { from { background-position: 100% 0; } to { background-position: 0 0; } }
+@media (prefers-reduced-motion: reduce) { .cb-thinking__line.is-live { background: none; color: var(--cb-ink-2); } }

@@ -1,0 +1,22 @@
+.cb-skeleton {
+  display: grid;
+  gap: var(--cb-3);
+}
+
+.cb-skeleton span {
+  height: 12px;
+  border-radius: 4px;
+  background: var(--cb-surface-hover);
+  animation: cb-breathe 1.4s ease-in-out infinite alternate;
+}
+
+.cb-skeleton--card { gap: var(--cb-4); }
+.cb-skeleton .cb-skeleton__title { width: 34%; height: 14px; }
+.cb-skeleton__fields { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--cb-5); }
+.cb-skeleton__fields div { display: grid; gap: var(--cb-2); }
+.cb-skeleton__fields span:first-child { width: 45%; height: 9px; }
+.cb-skeleton__rows { display: grid; gap: var(--cb-4); }
+.cb-skeleton__rows div { display: grid; grid-template-columns: 24% 1fr; gap: var(--cb-5); }
+.cb-skeleton svg { width: 100%; animation: cb-breathe 1.4s ease-in-out infinite alternate; }
+.cb-skeleton :is(rect, circle) { fill: var(--cb-surface-hover); }
+.cb-skeleton path { fill: none; stroke: var(--cb-line); stroke-width: 2; }

@@ -1,0 +1,86 @@
+/* Wrap the UI in .cb-root. Nothing here touches elements outside it. */
+.cb-root {
+  background: var(--cb-surface);
+  color: var(--cb-ink);
+  font-family: var(--cb-font);
+  font-size: var(--cb-text-md);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.cb-root *,
+.cb-root *::before,
+.cb-root *::after {
+  box-sizing: border-box;
+}
+
+.cb-root :where(h1, h2, h3, h4, p, ul, ol, dl, dd, figure) {
+  margin: 0;
+  padding: 0;
+}
+
+.cb-root :where(ul, ol) {
+  list-style: none;
+}
+
+.cb-root :where(button, textarea, input) {
+  color: inherit;
+  font: inherit;
+}
+
+.cb-root :where(button, a, [tabindex]):focus-visible {
+  outline: 2px solid var(--cb-accent);
+  outline-offset: 2px;
+}
+
+.cb-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/*
+ * The status mark, shared by every map, chart and label.
+ * Solid is finished, a ring is waiting, colour means it needs a look.
+ */
+.cb-root [data-tone] { --tone: var(--cb-mark-done); }
+.cb-root [data-tone='info'] { --tone: var(--cb-mark-info); }
+.cb-root [data-tone='warning'] { --tone: var(--cb-mark-warning); }
+.cb-root [data-tone='negative'] { --tone: var(--cb-mark-negative); }
+
+.cb-dot { display: inline-block; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--tone); }
+[data-tone='neutral'] > .cb-dot,
+.cb-dot[data-tone='neutral'] { border: 2px solid var(--cb-mark-done); background: var(--cb-surface); }
+
+.cb-link { padding: 0; border: 0; background: none; color: var(--cb-ink-2); font-size: var(--cb-text-sm); text-align: left; text-decoration: underline; text-decoration-color: var(--cb-line-strong); text-underline-offset: 3px; cursor: pointer; }
+.cb-link:hover { color: var(--cb-accent); text-decoration-color: currentColor; }
+
+@keyframes cb-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes cb-rise {
+  from { opacity: 0; transform: translateY(5px); }
+}
+
+@keyframes cb-grow {
+  from { transform: scaleX(0); }
+}
+
+@keyframes cb-breathe {
+  to { opacity: 0.45; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cb-root *,
+  .cb-root *::before,
+  .cb-root *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

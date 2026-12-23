@@ -1,0 +1,13 @@
+.cb-welcome { width: 100%; max-width: 620px; margin: auto; }
+
+.cb-welcome h2 {
+  font-family: var(--cb-font-display);
+  font-size: clamp(1.5rem, 6cqi, 2.25rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.cb-welcome > p { max-width: 54ch; margin-top: var(--cb-3); color: var(--cb-ink-2); }
+.cb-welcome .cb-prompts { margin-top: var(--cb-6); }

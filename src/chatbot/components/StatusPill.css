@@ -1,0 +1,4 @@
+.cb-pill { display: inline-flex; align-items: center; gap: 6px; color: var(--cb-ink-2); font-size: var(--cb-text-sm); font-weight: 400; line-height: 1.5; white-space: nowrap; }
+.cb-pill .cb-dot { width: 8px; height: 8px; }
+.cb-pill--warning { color: var(--cb-warning); font-weight: 600; }
+.cb-pill--negative { color: var(--cb-negative); font-weight: 600; }

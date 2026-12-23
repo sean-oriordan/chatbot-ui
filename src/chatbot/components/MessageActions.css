@@ -1,0 +1,2 @@
+.cb-actions { display: flex; align-items: center; gap: 2px; margin-left: -8px; }
+.cb-actions__status { margin-left: var(--cb-2); color: var(--cb-ink-3); font-size: var(--cb-text-xs); }

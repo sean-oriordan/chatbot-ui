@@ -1,0 +1,9 @@
+.cb-compare { width: 100%; border-collapse: collapse; font-size: var(--cb-text-sm); font-variant-numeric: tabular-nums; table-layout: fixed; }
+.cb-compare :is(th, td) { padding: 7px var(--cb-4) 7px 0; text-align: left; vertical-align: baseline; overflow-wrap: anywhere; }
+.cb-compare :is(th, td):first-child { width: 28%; }
+.cb-compare :is(th, td):nth-child(2) { width: 26%; }
+.cb-compare thead th { color: var(--cb-ink-3); font-weight: 400; }
+.cb-compare tbody :is(th, td) { border-top: 1px solid var(--cb-line); }
+.cb-compare :is(tbody th, td) { color: var(--cb-ink-2); font-weight: 400; }
+.cb-compare td strong { margin-right: var(--cb-3); color: var(--cb-ink); font-weight: 600; }
+.cb-compare tr[data-same] strong { color: var(--cb-ink-2); font-weight: 400; }

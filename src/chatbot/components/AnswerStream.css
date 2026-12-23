@@ -1,0 +1,5 @@
+.cb-answer > div:empty { display: none; }
+.cb-answer { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cb-4); }
+.cb-answer__block { min-width: 0; margin-block: var(--cb-2); animation: cb-rise 280ms var(--cb-ease) backwards; }
+.cb-answer pre { margin: 0; overflow-x: auto; font-family: var(--cb-font-mono); font-size: var(--cb-text-sm); line-height: 1.55; }
+.cb-answer__code { padding: var(--cb-3) var(--cb-4); border-radius: var(--cb-radius-md); background: var(--cb-surface-sunken); }

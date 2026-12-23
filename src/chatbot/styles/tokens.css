@@ -1,0 +1,112 @@
+/*
+ * Chatbot design tokens.
+ * Rebrand here: every component reads these variables and nothing else.
+ */
+:root {
+  /* Surfaces */
+  --cb-surface: #ffffff;
+  --cb-surface-sunken: #f5f6f7;
+  --cb-surface-hover: #eceef0;
+  --cb-surface-raised: #ffffff;
+
+  /* Text */
+  --cb-ink: #15181c;
+  --cb-ink-2: #4a5159;
+  --cb-ink-3: #646c75;
+
+  /* Lines */
+  --cb-line: #e3e6e9;
+  --cb-line-strong: #b4bac1;
+
+  /* Accent: links, focus and selection only */
+  --cb-accent: #1f54b8;
+  --cb-accent-hover: #173f8c;
+  --cb-accent-soft: #eaf0fb;
+  --cb-on-accent: #ffffff;
+
+  /* The user's own messages */
+  --cb-user: #f0f2f4;
+  --cb-on-user: #15181c;
+
+  /* Status */
+  --cb-positive: #2b6b4c;
+  --cb-positive-soft: #eaf3ee;
+  --cb-warning: #8f5400;
+  --cb-warning-soft: #fcf1de;
+  --cb-negative: #b8261b;
+  --cb-negative-soft: #fcecea;
+
+  /* Buttons that act: ink, so colour stays free for status */
+  --cb-action: var(--cb-ink);
+  --cb-action-hover: var(--cb-ink-2);
+  --cb-on-action: var(--cb-surface);
+
+  /* Marks in maps and charts. Finished work is grey, so problems stand out. */
+  --cb-mark-done: #a7aeb6;
+  --cb-mark-info: #3b73d9;
+  --cb-mark-warning: #c97d00;
+  --cb-mark-negative: #cf2e22;
+
+  /* Type */
+  --cb-font: 'Inter Variable', Inter, 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --cb-font-display: 'Inter Variable', Inter, 'Segoe UI Variable Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --cb-font-mono: 'Cascadia Mono', 'SF Mono', ui-monospace, Consolas, monospace;
+  --cb-text-xs: 0.75rem;
+  --cb-text-sm: 0.8125rem;
+  --cb-text-md: 0.9375rem;
+  --cb-text-lg: 1.125rem;
+  --cb-text-xl: 2.25rem;
+
+  /* Space (4px base) */
+  --cb-1: 0.25rem;
+  --cb-2: 0.5rem;
+  --cb-3: 0.75rem;
+  --cb-4: 1rem;
+  --cb-5: 1.25rem;
+  --cb-6: 1.5rem;
+  --cb-8: 2rem;
+  --cb-12: 3rem;
+
+  /* Shape */
+  --cb-radius-sm: 5px;
+  --cb-radius-md: 7px;
+  --cb-radius-lg: 12px;
+  --cb-shadow-raised: 0 1px 2px rgb(21 24 28 / 0.06), 0 4px 14px rgb(21 24 28 / 0.06);
+  --cb-shadow-float: 0 1px 3px rgb(21 24 28 / 0.12), 0 14px 40px rgb(21 24 28 / 0.18);
+
+  /* Motion */
+  --cb-fast: 130ms;
+  --cb-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --cb-text-lead: 1.1875rem;
+}
+
+[data-cb-theme='dark'] {
+  color-scheme: dark;
+  --cb-surface: #16181b;
+  --cb-surface-sunken: #1d2024;
+  --cb-surface-hover: #292d32;
+  --cb-surface-raised: #202327;
+  --cb-ink: #eceef0;
+  --cb-ink-2: #b8bec5;
+  --cb-ink-3: #949ba3;
+  --cb-line: #2f3439;
+  --cb-line-strong: #565d65;
+  --cb-accent: #8db4ff;
+  --cb-accent-hover: #b3ccff;
+  --cb-accent-soft: #1f2d47;
+  --cb-on-accent: #101a2e;
+  --cb-user: #262a2f;
+  --cb-on-user: #eceef0;
+  --cb-positive: #83cba5;
+  --cb-positive-soft: #1b3327;
+  --cb-warning: #f0b55c;
+  --cb-warning-soft: #3a2c14;
+  --cb-negative: #ff948a;
+  --cb-negative-soft: #43201d;
+  --cb-shadow-raised: 0 1px 2px rgb(0 0 0 / 0.3), 0 6px 20px rgb(0 0 0 / 0.25);
+  --cb-shadow-float: 0 2px 6px rgb(0 0 0 / 0.4), 0 18px 48px rgb(0 0 0 / 0.5);
+  --cb-mark-done: #6b727a;
+  --cb-mark-info: #6f9ff5;
+  --cb-mark-warning: #e3a23c;
+  --cb-mark-negative: #f26b5f;
+}
