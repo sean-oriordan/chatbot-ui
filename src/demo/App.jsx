@@ -40,6 +40,7 @@ export function App() {
           {Object.entries(VIEWS).map(([key, { label }]) => (
             <a key={key} href={`#${key}`} aria-current={key === view ? 'page' : undefined}>{label}</a>
           ))}
+          <a href="/agents.html">Agent UI</a>
         </nav>
         <span className="demo-bar__note">Sample data</span>
         <IconButton icon={dark ? 'sun' : 'moon'} label={dark ? 'Use light theme' : 'Use dark theme'} onClick={() => setDark(!dark)} />

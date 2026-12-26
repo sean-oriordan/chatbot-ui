@@ -11,6 +11,18 @@ The demo has four views: **Answers** (visual answers replayed from raw model tex
 
 To hand this to a coding agent, copy both files in `handoff` to the root of your app, along with `src/chatbot` and `skills/response-components`.
 
+## Agent UI
+
+`src/agent-ui` is a set of 24 parts for AI agents: thinking, actions, plans, streaming answers, questions, a prompt bar and more. Open `/agents.html` to see and try them all.
+
+- To use it, copy `src/agent-ui` without `gallery/`. It needs React and nothing else.
+- Wrap your page in `<div className="ag">`. Add `data-theme="dark"` for dark mode. Colours are variables at the top of `agent-ui.css`.
+- `gallery/demos.jsx` shows the props for every part.
+- For a live stream, pass `StreamingText` the text so far with `live`, and set `done` when it ends.
+- `Thinking`, `ToolRun`, `TaskRows`, `TaskPlan` and `Subagents` play their steps on a timer. Replace the timer with your own events before using them for real work.
+
+The ideas come from [Beautiful UI](https://www.beautifului.dev/), [assistant-ui Elements](https://www.assistant-ui.com/elements), [AI Elements](https://elements.ai-sdk.dev/) and [ElevenLabs UI](https://ui.elevenlabs.io/). The code here was written from scratch.
+
 ## Start here: better answers from a raw stream
 
 `AnswerStream` replaces your Markdown component. Give it the raw text received so far:
